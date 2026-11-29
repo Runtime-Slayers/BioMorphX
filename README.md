@@ -1,5 +1,10 @@
 # BioMorphX (`biomorphx` v1.0.0)
 
+[![PyPI version](https://img.shields.io/pypi/v/biomorphx.svg)](https://pypi.org/project/biomorphx/)
+[![Python versions](https://img.shields.io/pypi/pyversions/biomorphx.svg)](https://pypi.org/project/biomorphx/)
+[![License](https://img.shields.io/github/license/Runtime-Slayers/BioMorphX.svg)](https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE)
+[![Downloads](https://static.pepy.tech/badge/biomorphx)](https://pepy.tech/project/biomorphx)
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="GitHub License"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python Version"></a>
@@ -19,6 +24,14 @@
 
 > **Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering Python SDK**  
 > Developed and maintained under the [**Runtime-Slayers**](https://github.com/Runtime-Slayers) organization.
+
+---
+
+## Installation
+
+```bash
+pip install biomorphx
+```
 
 ---
 
@@ -69,6 +82,8 @@ The table below contrasts **BioMorphX** against the standard computational tools
 | **Safety Assurance & Traceability** | ❌ Silent NaNs | ❌ Silent NaNs | ❌ Silent print failures | ❌ Numerical divergence | ❌ Observational | **✅ SHA-256 `SafetyCertificate` + Finite-Sample Conformal Prediction** |
 
 ---
+
+## Key Features
 
 ### 2.2 The Six Foundational Novelties of BioMorphX
 
@@ -281,6 +296,8 @@ biomorphx show-snippet 06_bioprinter_gcode_and_stl
 biomorphx run-snippet 09_icu_ventilator_power_audit
 ```
 
+## Quickstart
+
 ### Python SDK Quickstart
 
 ```python
@@ -387,3 +404,20 @@ BioMorphX/
 
 BioMorphX is licensed under the [MIT License](LICENSE).  
 Copyright (c) 2026 BioMorphX Research Consortium & [Runtime-Slayers](https://github.com/Runtime-Slayers).
+
+---
+
+## Citation
+
+If you use BioMorphX in academic or clinical research, please cite:
+
+```bibtex
+@software{biomorphx_2026,
+  author       = {{BioMorphX Research Consortium} and {Runtime-Slayers}},
+  title        = {{BioMorphX: Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication \& Life-Critical Biomedical Engineering Python SDK}},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {https://github.com/Runtime-Slayers/BioMorphX},
+  note         = {PyPI: https://pypi.org/project/biomorphx/}
+}
+```

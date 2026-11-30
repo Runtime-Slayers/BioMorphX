@@ -1,4 +1,4 @@
-# BioMorphX (`biomorphx` v1.0.0)
+# BioMorphX (`biomorphx` v1.0.1)
 
 [![PyPI version](https://img.shields.io/pypi/v/biomorphx.svg)](https://pypi.org/project/biomorphx/)
 [![Python versions](https://img.shields.io/pypi/pyversions/biomorphx.svg)](https://pypi.org/project/biomorphx/)
@@ -9,7 +9,7 @@
   <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
   <a href="https://pypi.org/project/biomorphx/"><img src="https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Supported Python Versions: 3.9 through 3.13"></a>
   <a href="https://github.com/Runtime-Slayers/BioMorphX/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Runtime-Slayers/BioMorphX/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Status" alt="GitHub Actions CI Status"></a>
-  <a href="https://pypi.org/project/biomorphx/"><img src="https://img.shields.io/badge/PyPI-v1.0.0%20Published-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package Published"></a>
+  <a href="https://pypi.org/project/biomorphx/"><img src="https://img.shields.io/badge/PyPI-v1.0.1%20Published-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package Published"></a>
   <a href="https://github.com/Runtime-Slayers/BioMorphX"><img src="https://img.shields.io/badge/Architecture-OMMT%20Cross--Scale-8A2BE2.svg?style=for-the-badge" alt="OMMT Cross-Scale Architecture"></a>
 </p>
 
@@ -281,7 +281,7 @@ git clone https://github.com/Runtime-Slayers/BioMorphX.git
 cd BioMorphX
 
 # Install the wheel bundled in dist/
-pip install ./dist/biomorphx-1.0.0-py3-none-any.whl
+pip install ./dist/biomorphx-1.0.1-py3-none-any.whl
 ```
 
 ### Option 3: Developer / Editable Installation
@@ -326,7 +326,7 @@ After `pip install biomorphx`, open any Python console (`python` or IPython/Jupy
 ```python
 >>> import biomorphx as bmx
 >>> bmx.__version__
-'1.0.0'
+'1.0.1'
 >>> bmx.self_test()["all_passed"]
 True
 >>> [s["name"] for s in bmx.list_snippets()[:3]]
@@ -413,8 +413,8 @@ BioMorphX/
 │   ├── cli.py                         # Console CLI entrypoint (biomorphx command)
 │   └── core.py                        # Full cross-scale OMMT mathematical implementation
 ├── dist/
-│   ├── biomorphx-1.0.0-py3-none-any.whl  # Pre-compiled Wheel for immediate offline pip install
-│   └── biomorphx-1.0.0.tar.gz         # Source distribution tarball
+│   ├── biomorphx-1.0.1-py3-none-any.whl  # Pre-compiled Wheel for immediate offline pip install
+│   └── biomorphx-1.0.1.tar.gz         # Source distribution tarball
 ├── docs/
 │   └── README_BioMorphX_Installation_Guide.md.pdf # Comprehensive illustrated guide
 ├── examples/
@@ -453,7 +453,7 @@ If you use BioMorphX in academic or clinical research, please cite (or use GitHu
   author       = {{BioMorphX Research Consortium} and {Runtime-Slayers}},
   title        = {{BioMorphX: Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication \& Life-Critical Biomedical Engineering Python SDK}},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   url          = {https://github.com/Runtime-Slayers/BioMorphX},
   note         = {PyPI: https://pypi.org/project/biomorphx/}
 }

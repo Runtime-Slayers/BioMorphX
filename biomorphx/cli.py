@@ -7,7 +7,7 @@ from .core import __version__, list_snippets, get_snippet, run_snippet, self_tes
 def main():
     parser = argparse.ArgumentParser(
         prog="biomorphx",
-        description="BioMorphX v1.0.0 — Cross-Scale Mechano-Genomic, Biomaterial, Nanofab & Clinical SDK",
+        description=f"BioMorphX v{__version__} — Cross-Scale Mechano-Genomic, Biomaterial, Nanofab & Clinical SDK",
     )
     parser.add_argument("--version", action="version", version=f"biomorphx {__version__}")
     sub = parser.add_subparsers(dest="cmd")

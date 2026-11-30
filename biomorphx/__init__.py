@@ -1,5 +1,5 @@
 """
-BioMorphX (v1.0.0) — Unified Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
+BioMorphX (v1.0.1) — Unified Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
 & Life-Critical Biomedical Engineering Python SDK.
 
 Quick Console Usage:

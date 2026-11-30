@@ -5,8 +5,8 @@ type: software
 authors:
   - name: "BioMorphX Research Consortium"
   - name: "Runtime-Slayers"
-version: 1.0.0
-date-released: 2026-10-14
+version: 1.0.1
+date-released: 2026-11-30
 license: MIT
 repository-code: "https://github.com/Runtime-Slayers/BioMorphX"
 url: "https://pypi.org/project/biomorphx/"

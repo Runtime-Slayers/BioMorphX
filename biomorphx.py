@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BioMorphX (v1.0.0) — The Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
+BioMorphX (v1.0.1) — The Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
 & Life-Critical Biomedical Engineering Python Library
 ===================================================================================
 
@@ -43,7 +43,7 @@ from typing import Any, Callable
 import numpy as np
 from scipy import fft, ndimage, optimize, stats
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "BioMorphX Research Consortium"
 __all__ = [
     "__version__",

@@ -1,9 +1,9 @@
-# `biomorphx` (v1.0.0) — Developer Guide, API Reference & Life-Critical Safety Architecture
+# `biomorphx` (v1.0.1) — Developer Guide, API Reference & Life-Critical Safety Architecture
 
 **Paradigm:** *Omni-Scale Morpho-Mechanical Transduction (OMMT)*  
 **Distribution Formats:**
-1. **`pip`-Installable Python Wheel:** `biomorphx-1.0.0-py3-none-any.whl`
-2. **Source Distribution Archive:** `biomorphx-1.0.0.tar.gz`
+1. **`pip`-Installable Python Wheel:** `biomorphx-1.0.1-py3-none-any.whl`
+2. **Source Distribution Archive:** `biomorphx-1.0.1.tar.gz`
 3. **Zero-Dependency Drop-In Single-File SDK:** `biomorphx.py`
 
 ## 1. Why `biomorphx` Exists: Solving the Fragmentation of Biological & Biomedical Computing
@@ -19,9 +19,9 @@ Existing Python libraries operate in isolated silos without physical or mechanic
 
 ### Install from the Wheel or Source Distribution
 ```bash
-pip install biomorphx-1.0.0-py3-none-any.whl
+pip install biomorphx-1.0.1-py3-none-any.whl
 # OR
-pip install biomorphx-1.0.0.tar.gz
+pip install biomorphx-1.0.1.tar.gz
 ```
 
 ### Command-Line Interface (`biomorphx`)

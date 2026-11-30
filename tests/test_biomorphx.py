@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BioMorphX (v1.0.0) — 15-Test Life-Critical Verification Suite (40+ Assertions)
+BioMorphX (v1.0.1) — 15-Test Life-Critical Verification Suite (40+ Assertions)
 Validates all submodules, exports real 3D bioprinting G-Code and STL meshes,
 and generates the 6-panel publication-grade visual showcase figure.
 """
@@ -38,7 +38,11 @@ import biomorphx as bmx
 # 4. Run Comprehensive Unit & Life-Critical Safety Test Suite (15 Tests, 40+ Assertions)
 class TestBioMorphXSuite(unittest.TestCase):
     def test_01_version_and_namespaces(self):
-        self.assertEqual(bmx.__version__, "1.0.0")
+        self.assertEqual(bmx.__version__, "1.0.1")
+        pyproject_text = (REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8")
+        self.assertIn(f'version = "{bmx.__version__}"', pyproject_text)
+        self.assertTrue((REPO_ROOT / "biomorphx" / "py.typed").is_file())
+        self.assertTrue((REPO_ROOT / "biomorphx" / "__main__.py").is_file())
         self.assertTrue(hasattr(bmx, "__all__"))
         for sub in ("safety", "seqmech", "biomaterials", "nanofab", "imaging", "clinical", "snippets"):
             self.assertTrue(hasattr(bmx, sub))
@@ -309,5 +313,5 @@ if __name__ == "__main__":
 
     if HAS_MPL:
         generate_showcase(OUTPUT_DIR)
-    print("BioMorphX v1.0.0 verification suite passed with 100% success!")
+    print(f"BioMorphX v{bmx.__version__} verification suite passed with 100% success!")
 

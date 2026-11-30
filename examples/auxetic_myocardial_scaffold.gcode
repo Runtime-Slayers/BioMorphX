@@ -1,5 +1,5 @@
 ; ===================================================================
-; BioMorphX v1.0.0 — 3D Auxetic Metamaterial Bioprinter G-Code
+; BioMorphX v1.0.1 — 3D Auxetic Metamaterial Bioprinter G-Code
 ; Domain: 8.0 x 8.0 mm | Layers: 4 | Rib Angle: -24.0 deg
 ; Nozzle: 250 um | Extrusion Pressure: 9.8 kPa
 ; Predicted Live-Cell Viability: 95.63%

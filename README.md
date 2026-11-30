@@ -3,7 +3,6 @@
 [![PyPI version](https://img.shields.io/pypi/v/biomorphx.svg)](https://pypi.org/project/biomorphx/)
 [![Python versions](https://img.shields.io/pypi/pyversions/biomorphx.svg)](https://pypi.org/project/biomorphx/)
 [![License](https://img.shields.io/github/license/Runtime-Slayers/BioMorphX.svg)](https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE)
-[![Downloads](https://static.pepy.tech/badge/biomorphx)](https://pepy.tech/project/biomorphx)
 
 <p align="center">
   <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>

@@ -1,6 +1,24 @@
 """
 BioMorphX (v1.0.0) — Unified Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
 & Life-Critical Biomedical Engineering Python SDK.
+
+Quick Console Usage:
+    >>> import biomorphx as bmx
+    >>> bmx.self_test()["all_passed"]
+    True
+    >>> bmx.analyze_mechano_protein("TVYAVTGRGDSPASSKPISINYRTEIDKPSQ")["unfolding_force_pN"]
+
+Submodules:
+    - biomorphx.safety       : Physiological bounds, split conformal intervals, SHA-256 certificates
+    - biomorphx.seqmech      : WLC protein force spectroscopy, CRISPR torque guides, mRNA optimizer
+    - biomorphx.biomaterials : 12-tissue atlas, auxetic hydrogels, scaffold degradation ODEs
+    - biomorphx.nanofab      : Auxetic G-code/STL bioprinting, shear-lysis audit, LNP microfluidics
+    - biomorphx.imaging      : Mechano-Beltrami Stress-Percolation (MBSP) filter & morphometry
+    - biomorphx.clinical     : Gattinoni mechanical power ICU audit & Sawchuk-Zaske PK/PD dosing
+    - biomorphx.snippets     : 12 built-in reproducible translational workflows
+
+CLI:
+    $ python -m biomorphx self-test
 """
 from types import SimpleNamespace
 from .core import (
@@ -77,3 +95,40 @@ snippets = SimpleNamespace(
     get_snippet=get_snippet,
     run_snippet=run_snippet,
 )
+
+__all__ = [
+    "__version__",
+    "__author__",
+    "safety",
+    "seqmech",
+    "biomaterials",
+    "nanofab",
+    "imaging",
+    "clinical",
+    "snippets",
+    "ClinicalBoundsError",
+    "LifeCriticalSafetyWarning",
+    "SafetyCertificate",
+    "verify_bounds",
+    "conformal_safety_interval",
+    "AA_MECH_TABLE",
+    "SANTALUCIA_NN",
+    "HUMAN_CODON_TABLE",
+    "NATIVE_TISSUE_ATLAS",
+    "PKPD_DRUG_ATLAS",
+    "SNIPPET_REGISTRY",
+    "analyze_mechano_protein",
+    "design_crispr_mechano_guide",
+    "optimize_mrna_construct",
+    "design_chrono_hydrogel",
+    "simulate_scaffold_degradation",
+    "generate_auxetic_gcode_and_stl",
+    "simulate_lnp_nanocarrier",
+    "mbsp_filter_and_quantify",
+    "audit_icu_hemodynamics_ventilation",
+    "optimize_renal_pkpd_dosing",
+    "list_snippets",
+    "get_snippet",
+    "run_snippet",
+    "self_test",
+]

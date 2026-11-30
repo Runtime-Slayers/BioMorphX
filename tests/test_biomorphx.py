@@ -39,8 +39,10 @@ import biomorphx as bmx
 class TestBioMorphXSuite(unittest.TestCase):
     def test_01_version_and_namespaces(self):
         self.assertEqual(bmx.__version__, "1.0.0")
+        self.assertTrue(hasattr(bmx, "__all__"))
         for sub in ("safety", "seqmech", "biomaterials", "nanofab", "imaging", "clinical", "snippets"):
             self.assertTrue(hasattr(bmx, sub))
+            self.assertIn(sub, bmx.__all__)
 
     def test_02_safety_bounds_verifier(self):
         self.assertAlmostEqual(bmx.verify_bounds("pH", 7.4, 6.8, 7.8), 7.4)

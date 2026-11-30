@@ -21,25 +21,52 @@ keywords = [
     "crispr",
     "biomedical",
     "computational-biology",
+    "bioprinting",
+    "tissue-engineering",
+    "hydrogel",
+    "pharmacokinetics",
+    "clinical-decision-support",
+    "conformal-prediction",
+    "microfluidics",
+    "bioengineering",
+    "mechanotransduction",
+    "medical-imaging",
+    "mrna",
+    "lipid-nanoparticles",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Topic :: Scientific/Engineering",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Mathematics",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",
     "Topic :: Scientific/Engineering :: Physics",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
 ]
 dependencies = [
     "numpy>=1.21.0",
     "scipy>=1.7.0",
 ]
+
+[project.optional-dependencies]
+viz = ["matplotlib>=3.5.0"]
+dev = ["pytest>=7.0.0", "build>=1.0.0", "twine>=4.0.0"]
+all = ["matplotlib>=3.5.0"]
 
 [project.scripts]
 biomorphx = "biomorphx.cli:main"
@@ -50,3 +77,14 @@ Repository = "https://github.com/Runtime-Slayers/BioMorphX"
 PyPI = "https://pypi.org/project/biomorphx/"
 Documentation = "https://github.com/Runtime-Slayers/BioMorphX#readme"
 Issues = "https://github.com/Runtime-Slayers/BioMorphX/issues"
+Changelog = "https://github.com/Runtime-Slayers/BioMorphX/releases"
+Download = "https://pypi.org/project/biomorphx/#files"
+
+[tool.setuptools.packages.find]
+include = ["biomorphx*"]
+
+[tool.setuptools.package-data]
+biomorphx = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

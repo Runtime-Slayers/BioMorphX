@@ -14,7 +14,13 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-        python-version: ["3.9", "3.10", "3.11", "3.12"]
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+        exclude:
+          - os: ubuntu-latest
+            python-version: "3.9"
+        include:
+          - os: ubuntu-24.04
+            python-version: "3.9"
 
     steps:
       - name: Check out repository
@@ -36,6 +42,8 @@ jobs:
 
       - name: Run CLI self-test
         run: |
+          biomorphx --version
+          python -m biomorphx --version
           biomorphx self-test
 
       - name: Run 15-test life-critical verification suite

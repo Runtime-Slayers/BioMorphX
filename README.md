@@ -6,20 +6,20 @@
 [![Downloads](https://static.pepy.tech/badge/biomorphx)](https://pepy.tech/project/biomorphx)
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="GitHub License"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python Version"></a>
-  <a href="https://github.com/Runtime-Slayers/BioMorphX/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI%20Status-Passing%20(Multi--OS)-success.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Status"></a>
-  <a href="https://pypi.org/"><img src="https://img.shields.io/badge/PyPI%20Release%20Readiness-v1.0.0%20Staged-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Release Readiness"></a>
-  <a href="https://github.com/Runtime-Slayers/BioMorphX"><img src="https://img.shields.io/badge/Architecture-OMMT%20Cross--Scale-8A2BE2.svg?style=for-the-badge" alt="Architecture"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
+  <a href="https://pypi.org/project/biomorphx/"><img src="https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Supported Python Versions: 3.9 through 3.13"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Runtime-Slayers/BioMorphX/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Status" alt="GitHub Actions CI Status"></a>
+  <a href="https://pypi.org/project/biomorphx/"><img src="https://img.shields.io/badge/PyPI-v1.0.0%20Published-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package Published"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX"><img src="https://img.shields.io/badge/Architecture-OMMT%20Cross--Scale-8A2BE2.svg?style=for-the-badge" alt="OMMT Cross-Scale Architecture"></a>
 </p>
 
 <p align="center">
-  <a href="tests/test_biomorphx.py"><img src="https://img.shields.io/badge/Verification%20Suite-15%2F15%20Passed%20(100%25)-0D9488.svg?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Test Suite"></a>
-  <a href="biomorphx/core.py"><img src="https://img.shields.io/badge/Safety%20Audits-SHA--256%20Cryptographic-EA580C.svg?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Safety Guardrails"></a>
-  <a href="biomorphx/core.py"><img src="https://img.shields.io/badge/Conformal%20Guarantees-95%25%20Distribution--Free-2563EB.svg?style=for-the-badge" alt="Conformal Prediction"></a>
-  <a href="https://github.com/Runtime-Slayers"><img src="https://img.shields.io/badge/Organization-Runtime--Slayers-DC2626.svg?style=for-the-badge&logo=github&logoColor=white" alt="Organization"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/tests/test_biomorphx.py"><img src="https://img.shields.io/badge/Verification%20Suite-15%2F15%20Passed%20(100%25)-0D9488.svg?style=for-the-badge&logo=checkmarx&logoColor=white" alt="15 of 15 Verification Tests Passed"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/biomorphx/core.py"><img src="https://img.shields.io/badge/Safety%20Audits-SHA--256%20Cryptographic-EA580C.svg?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="SHA-256 Cryptographic Safety Guardrails"></a>
+  <a href="https://github.com/Runtime-Slayers/BioMorphX/blob/main/biomorphx/core.py"><img src="https://img.shields.io/badge/Conformal%20Guarantees-95%25%20Distribution--Free-2563EB.svg?style=for-the-badge" alt="95% Distribution-Free Conformal Prediction"></a>
+  <a href="https://github.com/Runtime-Slayers"><img src="https://img.shields.io/badge/Organization-Runtime--Slayers-DC2626.svg?style=for-the-badge&logo=github&logoColor=white" alt="Runtime-Slayers GitHub Organization"></a>
   <a href="https://github.com/psf/black"><img src="https://img.shields.io/badge/Code%20Style-Black-000000.svg?style=for-the-badge&logo=python&logoColor=white" alt="Code Style: Black"></a>
-  <img src="https://img.shields.io/badge/Maintained%3F-Yes-10B981.svg?style=for-the-badge" alt="Maintained">
+  <img src="https://img.shields.io/badge/Maintained%3F-Yes-10B981.svg?style=for-the-badge" alt="Actively Maintained">
 </p>
 
 > **Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering Python SDK**  
@@ -29,24 +29,45 @@
 
 ## Installation
 
+Install `biomorphx` directly from [PyPI](https://pypi.org/project/biomorphx/) (requires Python >= 3.9; NumPy and SciPy are installed automatically):
+
 ```bash
 pip install biomorphx
 ```
 
+Optional visualization support (`matplotlib` for generating 6-panel dashboards):
+
+```bash
+pip install "biomorphx[viz]"
+```
+
+Verify installation immediately in a terminal or Python console:
+
+```bash
+python -m biomorphx self-test
+python -c "import biomorphx as bmx; print(bmx.__version__, bmx.self_test()['all_passed'])"
+```
+
+See [Installation & Distribution](#7-installation--distribution) for GitHub, offline wheel, editable developer, and single-file air-gapped installation options.
+
 ---
 
 ## Table of Contents
+- [Installation](#installation)
 1. [Why BioMorphX Exists](#1-why-biomorphx-exists)
 2. [Systematic Comparison with Existing Frameworks (Why Ours is New & Novel)](#2-systematic-comparison-with-existing-frameworks-why-ours-is-new--novel)
+   - [Key Features](#key-features)
 3. [Omni-Scale Morpho-Mechanical Transduction Architecture](#3-omni-scale-morpho-mechanical-transduction-architecture)
 4. [Core Submodules & One-Liner API Reference](#4-core-submodules--one-liner-api-reference)
 5. [Auxetic Implant & Bioprinting Workflow](#5-auxetic-implant--bioprinting-workflow)
 6. [Clinical ICU & Pharmacokinetic Safety Engine](#6-clinical-icu--pharmacokinetic-safety-engine)
 7. [Installation & Distribution](#7-installation--distribution)
 8. [Command-Line Interface & Built-In Snippets](#8-command-line-interface--built-in-snippets)
+   - [Quickstart](#quickstart)
 9. [Comprehensive Verification Suite & Visual Showcase](#9-comprehensive-verification-suite--visual-showcase)
 10. [Repository Layout](#10-repository-layout)
 11. [License](#11-license)
+- [Citation](#citation)
 
 ---
 
@@ -298,6 +319,20 @@ biomorphx run-snippet 09_icu_ventilator_power_audit
 
 ## Quickstart
 
+### Interactive Python Console (REPL)
+
+After `pip install biomorphx`, open any Python console (`python` or IPython/Jupyter) and run:
+
+```python
+>>> import biomorphx as bmx
+>>> bmx.__version__
+'1.0.0'
+>>> bmx.self_test()["all_passed"]
+True
+>>> [s["name"] for s in bmx.list_snippets()[:3]]
+['01_protein_mechano_unfolding', '02_crispr_supercoiling_guide', '03_ecm_mrna_construct_optimizer']
+```
+
 ### Python SDK Quickstart
 
 ```python
@@ -358,8 +393,10 @@ Running the verification suite automatically generates the **6-panel publication
 * **Panel F:** Renal-adjusted vancomycin PK/PD therapeutic corridor and nephrotoxicity trough boundaries across creatinine clearance.
 
 The rendered high-resolution figures are exported to:
-- [`examples/biomorphx_sdk_showcase.png`](examples/biomorphx_sdk_showcase.png)
-- [`examples/biomorphx_sdk_showcase.pdf`](examples/biomorphx_sdk_showcase.pdf)
+- [`examples/biomorphx_sdk_showcase.png`](https://github.com/Runtime-Slayers/BioMorphX/blob/main/examples/biomorphx_sdk_showcase.png)
+- [`examples/biomorphx_sdk_showcase.pdf`](https://github.com/Runtime-Slayers/BioMorphX/blob/main/examples/biomorphx_sdk_showcase.pdf)
+
+![BioMorphX 6-Panel Visual Showcase: Panel A WLC Force Spectroscopy, Panel B 12-Tissue Atlas Fibrosis Suppression, Panel C Autocatalytic Scaffold Degradation Kinetics, Panel D Herschel-Bulkley Nozzle Shear Viability, Panel E MBSP Nematic Morphometry, Panel F Renal Vancomycin PK/PD Corridor](https://raw.githubusercontent.com/Runtime-Slayers/BioMorphX/main/examples/biomorphx_sdk_showcase.png)
 
 ---
 
@@ -402,14 +439,14 @@ BioMorphX/
 
 ## 11. License
 
-BioMorphX is licensed under the [MIT License](LICENSE).  
+BioMorphX is licensed under the [MIT License](https://github.com/Runtime-Slayers/BioMorphX/blob/main/LICENSE).  
 Copyright (c) 2026 BioMorphX Research Consortium & [Runtime-Slayers](https://github.com/Runtime-Slayers).
 
 ---
 
 ## Citation
 
-If you use BioMorphX in academic or clinical research, please cite:
+If you use BioMorphX in academic or clinical research, please cite (or use GitHub's **Cite this repository** button powered by [`CITATION.cff`](https://github.com/Runtime-Slayers/BioMorphX/blob/main/CITATION.cff)):
 
 ```bibtex
 @software{biomorphx_2026,

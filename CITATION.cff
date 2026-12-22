@@ -1,24 +1,30 @@
 cff-version: 1.2.0
-title: "BioMorphX: Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering SDK"
-message: "If you use BioMorphX in academic or clinical research, please cite it using the metadata from this file."
+message: "If you use this software, please cite it as below."
 type: software
+title: "BioMorphX: Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering SDK"
 authors:
+  - family-names: "Boddu"
+    given-names: "Saran"
+    orcid: "https://orcid.org/0009-0006-4010-050X"
+    affiliation: "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
   - name: "BioMorphX Research Consortium"
   - name: "Runtime-Slayers"
-version: 1.0.1
-date-released: 2026-11-30
+  - name: "BRR1154"
+  - name: "B. Rajendra Reddy"
+version: "1.0.1"
+date-released: 2026-12-22
 license: MIT
 repository-code: "https://github.com/Runtime-Slayers/BioMorphX"
 url: "https://pypi.org/project/biomorphx/"
 keywords:
-  - bioinformatics
-  - mechanobiology
-  - genomics
-  - biomaterials
-  - nanofabrication
-  - crispr
-  - biomedical
-  - computational-biology
-  - bioprinting
-  - conformal-prediction
-  - pharmacokinetics
+  - "bioinformatics"
+  - "mechanobiology"
+  - "genomics"
+  - "biomaterials"
+  - "nanofabrication"
+  - "crispr"
+  - "biomedical"
+  - "computational-biology"
+  - "bioprinting"
+  - "conformal-prediction"
+  - "pharmacokinetics"

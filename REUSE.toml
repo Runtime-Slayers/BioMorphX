@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "BioMorphX"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/BioMorphX)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/BioMorphX"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "MIT"

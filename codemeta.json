@@ -1,0 +1,56 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "BioMorphX: Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering SDK",
+  "description": "Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering SDK",
+  "codeRepository": "https://github.com/Runtime-Slayers/BioMorphX",
+  "issueTracker": "https://github.com/Runtime-Slayers/BioMorphX/issues",
+  "version": "1.0.1",
+  "dateModified": "2026-12-22",
+  "dateCreated": "2026-12-22",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-4010-050X",
+      "givenName": "Saran",
+      "familyName": "Boddu",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "BioMorphX Research Consortium"
+    },
+    {
+      "@type": "Person",
+      "name": "Runtime-Slayers"
+    },
+    {
+      "@type": "Person",
+      "name": "BRR1154"
+    },
+    {
+      "@type": "Person",
+      "name": "B. Rajendra Reddy"
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "bioinformatics",
+    "mechanobiology",
+    "genomics",
+    "biomaterials",
+    "nanofabrication",
+    "crispr",
+    "biomedical",
+    "computational-biology",
+    "bioprinting",
+    "conformal-prediction",
+    "pharmacokinetics"
+  ],
+  "url": "https://pypi.org/project/biomorphx/",
+  "downloadUrl": "https://pypi.org/project/biomorphx/"
+}

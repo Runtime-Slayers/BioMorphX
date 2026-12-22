@@ -14,7 +14,7 @@
 <!-- RRID_BADGE -->
 <!-- BIOTOOLS_BADGE -->
 <!-- OSF_BADGE -->
-<!-- OPENSSF_BEST_PRACTICES_BADGE -->
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18525/badge)](https://www.bestpractices.dev/projects/18525)
 <!-- READTHEDOCS_BADGE -->
 <!-- PREPRINT_OR_JOSS_BADGE -->
 <!-- STANDARDS_BADGES_END -->

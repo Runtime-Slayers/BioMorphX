@@ -1,0 +1,15 @@
+name: biomorphx
+display_name: BioMorphX MBSP Filter
+visibility: public
+categories:
+  - Image Processing
+  - Measurement
+contributions:
+  commands:
+    - id: biomorphx.run_mbsp_filter
+      python_name: biomorphx.napari_widget:run_mbsp_filter
+      title: Run MBSP Stress-Percolation Filter
+  widgets:
+    - command: biomorphx.run_mbsp_filter
+      display_name: MBSP Filter (BioMorphX)
+      autogenerate: true

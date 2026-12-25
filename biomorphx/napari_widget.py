@@ -13,10 +13,13 @@ def run_mbsp_filter(
     """Apply the 4-Stage Mechano-Beltrami Stress-Percolation (MBSP) filter."""
     arr = np.asarray(image, dtype=float)
     if arr.ndim == 3:
-        # Convert RGB/RGBA to 2D grayscale if needed
-        arr = arr[..., :3].mean(axis=-1)
+        if arr.shape[-1] in (3, 4):
+            # 2D RGB / RGBA image -> grayscale
+            arr = arr[..., :3].mean(axis=-1)
+        else:
+            # 3D Z-stack (Z, Y, X) -> 2D max-intensity projection
+            arr = arr.max(axis=0)
 
     result = bmx.mbsp_filter_and_quantify(arr)
-    # Return the filtered 2D array (adjust key if your dict uses a different name)
     filtered = result.get("filtered_image", result.get("enhanced_image", arr))
     return np.asarray(filtered)

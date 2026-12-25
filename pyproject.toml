@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "biomorphx"
-version = "1.0.1"
+version = "1.0.2"
 description = "Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication & Life-Critical Biomedical Engineering SDK"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -33,9 +33,11 @@ keywords = [
     "medical-imaging",
     "mrna",
     "lipid-nanoparticles",
+    "napari",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
+    "Framework :: napari",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Healthcare Industry",
     "Intended Audience :: Developers",
@@ -71,6 +73,9 @@ all = ["matplotlib>=3.5.0"]
 [project.scripts]
 biomorphx = "biomorphx.cli:main"
 
+[project.entry-points."napari.manifest"]
+biomorphx = "biomorphx:napari.yaml"
+
 [project.urls]
 Homepage = "https://github.com/Runtime-Slayers/BioMorphX"
 Repository = "https://github.com/Runtime-Slayers/BioMorphX"
@@ -84,7 +89,7 @@ Download = "https://pypi.org/project/biomorphx/#files"
 include = ["biomorphx*"]
 
 [tool.setuptools.package-data]
-biomorphx = ["py.typed"]
+biomorphx = ["py.typed", "napari.yaml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

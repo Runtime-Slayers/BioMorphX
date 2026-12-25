@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BioMorphX (v1.0.1) — The Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
+BioMorphX (v1.0.2) — The Cross-Scale Mechano-Genomic, Biomaterial, Nanofabrication
 & Life-Critical Biomedical Engineering Python Library
 ===================================================================================
 
